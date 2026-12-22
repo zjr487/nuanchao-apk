@@ -1,0 +1,9 @@
+{
+  "appId": "com.nuanchao.elder",
+  "appName": "暖巢老人端",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true
+  }
+}

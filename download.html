@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>暖巢 App 下载中心</title>
+<style>
+:root{--brand:#E4633C;--brand-d:#C94B27;--teal:#2B9788;--blue:#3F78BC;--ink:#252321;--muted:#817B74;--line:#EDE6DC;--bg:#FBF7F1}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:radial-gradient(900px 500px at 5% -10%,#FFE4D2 0%,transparent 60%),radial-gradient(800px 500px at 100% 0%,#E3F3ED 0%,transparent 55%),#F5F1EB;color:var(--ink);min-height:100vh;padding:40px 20px}
+.wrap{max-width:1000px;margin:0 auto}
+.hero{text-align:center;margin-bottom:36px}
+.logo{width:72px;height:72px;border-radius:20px;background:linear-gradient(145deg,#EF8A60,#D65730);display:grid;place-items:center;color:#fff;font-size:32px;font-weight:800;margin:0 auto 16px;box-shadow:0 12px 28px rgba(214,87,48,.25)}
+h1{font-size:30px;margin-bottom:10px}
+.hero p{color:var(--muted);font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-bottom:30px}
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px;text-align:center;box-shadow:0 10px 30px rgba(91,68,48,.08);transition:transform .2s}
+.card:hover{transform:translateY(-4px)}
+.card .ic{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;color:#fff;font-size:24px;font-weight:800;margin:0 auto 14px}
+.card h2{font-size:19px;margin-bottom:8px}
+.card p{font-size:12.5px;color:var(--muted);line-height:1.6;margin-bottom:18px;min-height:40px}
+.btn{display:inline-block;background:var(--brand);color:#fff;text-decoration:none;padding:12px 24px;border-radius:12px;font-weight:700;font-size:14px}
+.btn:hover{background:var(--brand-d)}
+.btn.blue{background:var(--blue)}.btn.teal{background:var(--teal)}
+.ver{font-size:11px;color:var(--muted);margin-top:10px}
+.qr{margin-top:16px}
+.qr img{width:110px;height:110px;border-radius:12px;border:1px solid var(--line)}
+.note{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;font-size:13px;line-height:1.8;color:var(--ink)}
+.note b{color:var(--brand)}
+@media(max-width:760px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <div class="logo">暖</div>
+    <h1>暖巢 · 三端一云</h1>
+    <p>老人端 / 家属端 / 社区端 Android 安装包下载</p>
+  </div>
+
+  <!-- 将下方链接中的 YOUR_NAME/nuanchao-apk 替换为你的 GitHub 仓库地址 -->
+  <div class="grid">
+    <div class="card">
+      <div class="ic" style="background:#E4633C">老</div>
+      <h2>暖巢老人端</h2>
+      <p>超大字体 · 一键求救 · 用药打卡<br>AI 锻炼计划 · 天气语音播报</p>
+      <a class="btn" href="https://github.com/YOUR_NAME/nuanchao-apk/releases/latest/download/nuanchao-elder.apk">下载 APK</a>
+      <div class="ver">Android 8.0+ · 约 8 MB</div>
+      <div class="qr"><img src="qr/elder.png" alt="老人端下载二维码"></div>
+    </div>
+    <div class="card">
+      <div class="ic" style="background:#3F78BC">家</div>
+      <h2>暖巢家属端</h2>
+      <p>远程看护 · 健康趋势 · 安防告警<br>用药提醒 · 视频通话 · 锻炼同步</p>
+      <a class="btn blue" href="https://github.com/YOUR_NAME/nuanchao-apk/releases/latest/download/nuanchao-family.apk">下载 APK</a>
+      <div class="ver">Android 8.0+ · 约 8 MB</div>
+      <div class="qr"><img src="qr/family.png" alt="家属端下载二维码"></div>
+    </div>
+    <div class="card">
+      <div class="ic" style="background:#2B9788">社</div>
+      <h2>暖巢社区端</h2>
+      <p>社区服务 · 健康档案 · 安全守护<br>邻里活动 · 天气播报 · 三端联动</p>
+      <a class="btn teal" href="https://github.com/YOUR_NAME/nuanchao-apk/releases/latest/download/nuanchao-community.apk">下载 APK</a>
+      <div class="ver">Android 8.0+ · 约 8 MB</div>
+      <div class="qr"><img src="qr/community.png" alt="社区端下载二维码"></div>
+    </div>
+  </div>
+
+  <div class="note">
+    <b>安装提示：</b>下载后点击 APK 文件，按提示允许「安装未知来源应用」即可。<br>
+    <b>三端联动：</b>三台手机分别安装不同端，配置同一 Firebase 项目后即可实时同步血压、用药、锻炼打卡、天气播报等数据。<br>
+    <b>语音与电话：</b>语音播报使用系统原生 TTS；点击「打电话」直接跳转系统拨号盘。
+  </div>
+</div>
+</body>
+</html>

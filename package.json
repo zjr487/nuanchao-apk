@@ -1,0 +1,22 @@
+{
+  "name": "nuanchao-apk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "暖巢三端一云智慧养老平台 Android 安装包工程",
+  "scripts": {
+    "build:elder": "node scripts/build-one.js elder",
+    "build:family": "node scripts/build-one.js family",
+    "build:community": "node scripts/build-one.js community",
+    "build:all": "node scripts/build-all.js"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/app": "^6.0.1",
+    "@capacitor-community/text-to-speech": "^5.0.0",
+    "firebase": "^10.12.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}
